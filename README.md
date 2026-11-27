@@ -2,8 +2,6 @@
 
 Editor de marcenaria em português, sem backend. HTML, CSS e módulos JavaScript; Three.js 0.180.0 incluído localmente sob licença MIT.
 
-**[Abrir o editor Traço](https://traco-snowy.vercel.app/)** · [Executar localmente](#executar-o-projeto-localmente)
-
 ## Uso
 
 - Na primeira visita, o editor abre um projeto vazio, sem quarto ou móveis prontos.
